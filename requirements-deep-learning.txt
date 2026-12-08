@@ -1,0 +1,4 @@
+# Tested on Python 3.9, macOS Intel (CPU).
+numpy==1.26.4
+scikit-learn==1.6.1
+torch==2.2.2
